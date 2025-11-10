@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>אנפי פרזול - קטלוג מוצרים</title>
+  <style>
+    body {
+      font-family: 'Assistant', sans-serif;
+      background-color: #f8f9fa;
+      color: #222;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+    header {
+      background-color: #1d5c43;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+    }
+    .product-card h3 {
+      margin: 0.5rem 0;
+      color: #1d5c43;
+    }
+    .product-card p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    footer {
+      background: #1d5c43;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      background: #b2c70c;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.2s ease;
+    }
+    .btn:hover {
+      background: #9bb10a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>אנפי פרזול</h1>
+    <p>איכות • אמינות • חדשנות</p>
+  </header>
+
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:1.5rem;">קטלוג מוצרים</h2>
+    <div class="grid">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x180?text=%D7%9E%D7%91%D7%A8%D7%A9%D7%AA" alt="מברשת" />
+        <h3>מברשות</h3>
+        <p>מברשות רגילות, סנפיר והדבקה במידות שונות – רחב/נמוך, צר/גבוה, סנפיר 7000 ועוד.</p>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x180?text=%D7%A8%D7%A9%D7%AA%D7%95%D7%AA" alt="רשתות" />
+        <h3>רשתות</h3>
+        <p>פיברגלס, שקופה, פוליפרופילן וגלילה (0.5–2.5 מ׳) כולל חיתוך לפי מידה.</p>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x180?text=%D7%99%D7%93%D7%99%D7%95%D7%AA" alt="ידיות" />
+        <h3>ידיות</h3>
+        <p>חצי ידית (6/4 ברגים), קיפ, נירוסטה, אלומיניום ומשופרת – במגוון צבעים.</p>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x180?text=%D7%92%D7%9C%D7%92%D7%9C%D7%99%D7%9D" alt="גלגלים" />
+        <h3>גלגלים ופינות</h3>
+        <p>מותאם לדגמים 7000, 7300, 4300 – כולל פינות ונגדי נעילה.</p>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x180?text=%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%99%D7%9D" alt="מנעולים" />
+        <h3>מנעולים וספי דלת</h3>
+        <p>מנעולים רגילים, מתכווננים ונעילה משולשת – ספים קבועים או אוטומטיים.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:2rem;">
+      <a href="mailto:anfialuminium@gmail.com" class="btn">צור קשר להזמנה</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 אנפי פרזול | שירות ואיכות מעל הכל</p>
+  </footer>
+</body>
+</html>
